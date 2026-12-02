@@ -32,7 +32,7 @@ I'm a **3rd-year Gameplay Programming student** at **Gaming Campus in Paris**, p
 - **[Custom 3D Engine (`Moteur3D`)](https://github.com/yhoshiino/Moteur3DCPU)** — *C++ / C / SDL / CMake*  
   Custom rendering and math pipeline featuring SIMD vectorization, matrix transformations, and unit testing.
 
-- **[GameJam_Ghost](https://github.com/dark-dylan-dev/GameJam_Ghost)** — *Unreal Engine 5 / Blueprints*  
+- **[Haunted Souls](https://github.com/dark-dylan-dev/GameJam_Ghost)** — *Unreal Engine 5 / Blueprints*  
   Implemented enemy behaviors, movement logic, and core gameplay mechanics in a team Game Jam production.
 
 - **[Divinity Shard](https://github.com/Najimandroid/DivinitiesShards)** — *Unreal Engine 5 / Blueprints / UMG*  
